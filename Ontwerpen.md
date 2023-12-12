@@ -12,6 +12,10 @@ Hieronder staat een voorbeeld van een Wireflow met de User Story Als bezoeker wi
 ![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/27753eac-bac7-410c-87b5-2fb7a2617ff2)
 
 
+![image](https://github.com/RukiyaTossou/fix-the-flow-wireflow/assets/114156045/4886bdaa-0de2-42b3-8224-37d27bad5687)
+
+
+
 **Testen**
 Met een Wireflow laat je zien hoe een interactie op een website eruit komt te zien. Een Wireflow is voor jezelf, maar ook voor je team waar je mee samen werkt of om een product owner te laten zien hoe een interactie moet gaan werken. Andere mensen moeten je schets kunnen begrijpen. Het is belangrijk dat je netjes schetst, goede labels gebruikt en passende teksten schrijft.
 
